@@ -116,7 +116,10 @@ Story point value 7/10.
 * (US 09.02.01) As a borrower, I want to view the geolocation of where to receive a book I will be borrowing.
 Story point value 7/10.
 
-By the end of this sprint the user should be able to attach/delete/view a photo to their books and specify a location to meet.
+By the end of this sprint, the user should be able to attach/delete/view a photo to their books and specify a location to meet.
+
+### SPRINT 6
+In this sprint, we will be applying changes that were assigned after the original 
 
 
 
