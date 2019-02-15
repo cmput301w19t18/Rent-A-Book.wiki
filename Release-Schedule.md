@@ -99,8 +99,24 @@ Story point value 3/10.
 By the end of this sprint, we want to have the borrowing and returning features.
 
 ### SPRINT 5
-In this sprint, we will be focusing on eatures such as adding photographs to an owner's books as well as setting up the location of a meeting place.
+In this sprint, we will be focusing on features such as adding photographs to an owner's books as well as setting up the location of a meeting place.
 
+* (US 08.01.01) The owner will be able to optionally attach a photograph to a book of mine.
+Story point value 4/10.
+
+* (US 08.02.01) The owner can delete any attached photograph for a book of mine.
+Story point value 3/10.
+
+* (US 08.03.01 ) The owner or borrower will be able to  view any attached photograph for a book.
+Story point value 3/10.
+
+* ( US 09.01.01) The owner will be able to specify a geolocation on a map of where to receive a book when I accept a request on the book.
+Story point value 7/10.
+
+* (US 09.02.01) As a borrower, I want to view the geolocation of where to receive a book I will be borrowing.
+Story point value 7/10.
+
+By the end of this sprint the user should be able to attach/delete/view a photo to their books and specify a location to meet.
 
 
 
