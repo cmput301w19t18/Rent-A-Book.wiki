@@ -8,6 +8,8 @@ In this sprint, we focus on creating and populating our database using firebase.
 * (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. Story point value 3/10.
 * (US 02.02.01) Allowing the user to edit the contact information in my profile. Story point value 3/10.
 
+By the end of this sprint, we should have a working database with users profile information, their books and the ability to view and edit their profile and book information, in our prototype.
+
 ### SPRINT 2
 In this sprint, we want to implement the supplemental features of the previous use cases such as:
 * (US 02.03.01) Allowing the user to retrieve and show the profile of a presented username. Story point value 5/10.
@@ -16,8 +18,10 @@ In this sprint, we want to implement the supplemental features of the previous u
 * ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. Story point value 5/10.
 * (US 01.07.01) Allowing the user to delete a book in my books. Story point value 3/10.
 
+By the end of this sprint, the users should be able to scan books, view and declare book statuses, both manually and by scanning.
+
 ## SPRINT 3
-In this sprint, we will be focusing on implementing the Accepting, Receiving and Borrowing functions.
+In this sprint, we will be focusing on implementing the Accepting, Requesting and Borrowing functions.
 
 
 
