@@ -1,3 +1,15 @@
+US 01.02.01
+As an owner, I want the book description by scanning it off the book (at least the ISBN) because it makes entering new books much simpler and faster.
+
+US 01.03.01
+As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed so that I can tell if the book is free or in demand because I want to know if I can acquire it or rent it out.
+
+US 01.04.01
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers because I want to keep track of my books and who currently possesses the 
+
+US 01.05.01
+As an owner, I want to view a list of all my books, filtered by status so that I can see whether they are available to rent out or not.
+
 US 02.03.01 
 As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can quickly see important information before requesting or borrowing books.
 
