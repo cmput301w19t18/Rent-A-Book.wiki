@@ -85,9 +85,8 @@ As an owner, I want to specify a geolocation on a map of where to receive a book
 US 09.02.01
 As a borrower, I want to view the geolocation of where to receive a book I will be borrowing to meet with the owner at the specified location with ease and in an organized fashion.
 
-
 US 10.01.01 (Wow Feature)
-As a user, I want to be able to browse a selection of books recommended to me based on my preferences and borrowing history because I would like to read more books that I will enjoy.
+As a user, I want to rate a book I have borrowed so that other users can get an idea of how good it is before they borrow it.
 
 US 10.02.01 (Wow Feature)
-As a user, I want to rate a book I have borrowed so that other users can get an idea of how good it is before they borrow it.
+As a user, I want to be able to browse a selection of books recommended to me based on my preferences and borrowing history because I would like to read more books that I will enjoy.
