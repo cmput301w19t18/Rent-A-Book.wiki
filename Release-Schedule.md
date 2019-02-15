@@ -95,7 +95,8 @@ Story point value 3/10.
 
 * (US 07.02.01) Owners should be able to receive a returned book by scanning the book ISBN code to confirm they have it available.
 Story point value 3/10.
-* 
+*  US 10.01.01 (Wow Feature) As a user, I want to rate a book I have borrowed so that other users can get an idea of how good it is before they borrow it.
+Story point value 7/10.
 
 By the end of this sprint, we want to have the borrowing and returning features.
 
@@ -108,7 +109,7 @@ Story point value 4/10.
 * (US 08.02.01) The owner can delete any attached photograph for a book of mine.
 Story point value 3/10.
 
-* (US 08.03.01 ) The owner or borrower will be able to  view any attached photograph for a book.
+* (US 08.03.01 ) The owner or borrower will be able to view any attached photograph for a book.
 Story point value 3/10.
 
 * ( US 09.01.01) The owner will be able to specify a geolocation on a map of where to receive a book when I accept a request on the book.
@@ -120,7 +121,10 @@ Story point value 7/10.
 By the end of this sprint, the user should be able to attach/delete/view a photo to their books and specify a location to meet.
 
 ### SPRINT 6
-In this sprint, we will be applying changes that were assigned after the original 
+In this sprint, we will be applying changes that were assigned after the original as well as the very last use case our wow feature which involves giving the user book recommendations
+
+* US 10.02.01 (Wow Feature) As a user, I want to be able to browse a selection of books recommended to me based on my preferences and borrowing history because I would like to read more books that I will enjoy.
+Story point value 8/10.
 
 
 
