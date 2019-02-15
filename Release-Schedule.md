@@ -2,26 +2,78 @@
 
 ### SPRINT 1
 In this sprint, we focus on creating and populating our database using firebase. This sprint refers to: 
-*  (US 02.01.01) in which we allow users to create a profile with a unique username and my contact information. US 02.01.01 we estimate to have a story point value of 6/10
-*  (US 01.01.01) which will add books to the user's book list. Each book will have a clear, suitable description (at least title, author, and ISBN). For US 1.01.01  we estimate to have a story point value of 7/10  due to our lack of knowledge on firebase and other obstacles we might face. 
-* (US 01.06.01) Allowing the user to view and edit a book description in my books. Story point value 5/10.
-* (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. Story point value 3/10.
-* (US 02.02.01) Allowing the user to edit the contact information in my profile. Story point value 3/10.
+
+*  (US 02.01.01) in which we allow users to create a profile with a unique username and my contact information. 
+Story point value of 6/10.
+
+*  (US 01.01.01) which will add books to the user's book list. Each book will have a clear, suitable description (at least title, author, and ISBN). 
+Story point value of 7/10 .
+
+* (US 01.06.01) Allowing the user to view and edit a book description in my books. 
+Story point value 5/10.
+
+* (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. 
+Story point value 3/10.
+
+* (US 02.02.01) Allowing the user to edit the contact information in my profile. 
+Story point value 3/10.
 
 By the end of this sprint, we should have a working database with users profile information, their books and the ability to view and edit their profile and book information, in our prototype.
 
 ### SPRINT 2
 In this sprint, we want to implement the supplemental features of the previous use cases such as:
-* (US 02.03.01) Allowing the user to retrieve and show the profile of a presented username. Story point value 5/10.
-* (US 01.02.01) Getting the book description by scanning it off the book. Story point value 5/10.
-* (US 01.03.01) implementing the book status which would be Available, Accepted, Requested and Borrowed. Story point value 7/10.
-* ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. Story point value 5/10.
+
+* (US 02.03.01) Allowing the user to retrieve and show the profile of a presented username. 
+Story point value 5/10.
+
+* (US 01.02.01) Getting the book description by scanning it off the book. 
+Story point value 5/10.
+
+* (US 01.03.01) implementing the book status which would be Available, Accepted, Requested and Borrowed. 
+Story point value 7/10.
+
+* ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. 
+Story point value 5/10.
+
 * (US 01.07.01) Allowing the user to delete a book in my books. Story point value 3/10.
 
 By the end of this sprint, the users should be able to scan books, view and declare book statuses, both manually and by scanning.
 
 ### SPRINT 3
 In this sprint, we will be focusing on implementing the Accepting, Requesting and Borrowing functions.
+
+* (US 04.01.01) Allows user to request a book that is not currently accepted or borrowed.
+Story point value 4/10.
+
+* (US 04.02.01) Borrows can view a list of books they have requested, each book with its description, and owner username.
+Story point value 2/10.
+
+* (US 04.03.01) Owners should be notified of a book request.
+Story point value 2/10.
+
+* (US 04.04.01) Owners should be able to view all the requests on one of their books.
+Story point value 3/10.
+
+* (US 05.01.01) Owners should be able to accept a request on one of their books. (Any other requests are declined.)
+Story point value 2/10.
+
+* (US 05.02.01) Owners should be able to decline a request on one of their books.
+Story point value 2/10.
+
+* (US 05.03.01) Borrowers should be able to be notified of an accepted request.
+Story point value 2/10.
+
+* (US 05.04.01) Borrowers should be able to view a list of books they have requested that are accepted, each book with its description, and owner username.
+Story point value 5/10.
+
+* (US 06.01.01) Owners should be able to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+Story point value 6/10.
+
+* (US 06.02.01) Borrowers should be able to receive an accepted book by scanning the book ISBN code to confirm they have borrowed it.
+Story point value 6/10.
+
+* (US 06.03.01) Borrowers should be able to view a list of books they are borrowing, each book with its description and owner username. 
+Story point value 3/10.
 
 
 
