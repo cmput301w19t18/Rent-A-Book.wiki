@@ -10,6 +10,7 @@ In this sprint, we focus on creating and populating our database using firebase.
 
 ### SPRINT 2
 In this sprint, we want to implement the supplemental features of the previous use cases such as:
+* (US 02.03.01) Allowing the user to retrieve and show the profile of a presented username. Story point value 5/10.
 * (US 01.02.01) Getting the book description by scanning it off the book. Story point value 5/10.
 * (US 01.03.01) implementing the book status which would be Available, Accepted, Requested and Borrowed. Story point value 7/10.
 * ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. Story point value 5/10.
