@@ -15,6 +15,9 @@ Story point value 5/10.
 * (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. 
 Story point value 3/10.
 
+* (US 06.03.01) Borrowers should be able to view a list of books they are borrowing, each book with its description and owner username. 
+Story point value 3/10.
+
 * (US 02.02.01) Allowing the user to edit the contact information in my profile. 
 Story point value 3/10.
 
@@ -75,9 +78,6 @@ In this sprint, we will be focusing on implementing the Borrowing and Returning 
 Story point value 3/10.
 
 * (US 06.02.01) Borrowers should be able to receive an accepted book by scanning the book ISBN code to confirm they have borrowed it.
-Story point value 3/10.
-
-* (US 06.03.01) Borrowers should be able to view a list of books they are borrowing, each book with its description and owner username. 
 Story point value 3/10.
 
 * (US 07.01.01) Borrowers should be able to hand over a book they borrowed by scanning the book ISBN code to denote the book as available.
