@@ -75,8 +75,7 @@ Story point value 6/10.
 * (US 06.03.01) Borrowers should be able to view a list of books they are borrowing, each book with its description and owner username. 
 Story point value 3/10.
 
-
-
+By the end of this sprint, we want to have the accepting, borrowing, and requesting features.
 
 
 
