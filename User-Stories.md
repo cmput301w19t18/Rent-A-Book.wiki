@@ -10,6 +10,18 @@ As an owner, I want to view a list of all my books, and their descriptions, stat
 US 01.05.01
 As an owner, I want to view a list of all my books, filtered by status so that I can see whether they are available to rent out or not.
 
+US 01.06.01
+As an owner, I want to view and edit a book description in my books so that I can keep each book updated with a good overview
+
+US 01.07.01
+As an owner, I want to delete a book in my books so that books I don’t want no longer show up there.
+
+US 02.01.01
+As an owner or borrower, I want a profile with a unique username and my contact information so that people and my friends can find me easily.
+
+US 02.02.01
+As an owner or borrower, I want to edit the contact information in my profile so that in case my contact information changes, I can be contacted with the updated information.
+
 US 02.03.01 
 As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can quickly see important information before requesting or borrowing books.
 
