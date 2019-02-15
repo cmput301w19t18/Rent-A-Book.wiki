@@ -81,7 +81,7 @@ By the end of this sprint, we want to have the accepting and requesting features
 # PROJECT PART 5
 
 
-### Sprint 4
+### SPRINT 4
 In this sprint, we will be focusing on implementing the Borrowing and Returning functions.
 
 * (US 06.01.01) Owners should be able to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
