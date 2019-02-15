@@ -43,9 +43,15 @@ Story point value 5/10.
 By the end of this sprint, the users should be able to scan books, view and declare book statuses, both manually and by scanning.
 
 ### SPRINT 3
-In this sprint, we will be focusing on implementing the Accepting, Requesting functions.
+In this sprint, we will be focusing on implementing the Accepting, Requesting and Searching functions.
 
-* (US 04.01.01) Allows user to request a book that is not currently accepted or borrowed.
+* (US 03.01.01) Borrower's can specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
+Story point value 6/10.
+
+* (US 03.02.01) Borrower's will search results to show each book not currently accepted or borrowed with its description, owner username, and status.
+Story point value 6/10.
+
+* (US 04.01.01) Allows the user to request a book that is not currently accepted or borrowed.
 Story point value 4/10.
 
 * (US 04.02.01) Borrows can view a list of books they have requested, each book with its description, and owner username.
@@ -71,6 +77,10 @@ Story point value 5/10.
 
 By the end of this sprint, we want to have the accepting and requesting features.
 
+
+# PROJECT PART 5
+
+
 ### Sprint 4
 In this sprint, we will be focusing on implementing the Borrowing and Returning functions.
 
@@ -88,6 +98,8 @@ Story point value 3/10.
 
 By the end of this sprint, we want to have the borrowing and returning features.
 
+### SPRINT 5
+In this sprint, we will be focusing on eatures such as adding photographs to an owner's books as well as setting up the location of a meeting place.
 
 
 
