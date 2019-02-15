@@ -1,3 +1,18 @@
+US 02.03.01 
+As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can quickly see important information before requesting or borrowing books.
+
+US 03.01.01 
+As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that I can find specific books faster.
+
+US 03.02.01 
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can see all the books I can request to borrow and not worry about whether it's been borrowed or not.
+
+US 04.01.01 
+As a borrower, I want to request a book that is not currently accepted or borrowed so that I can not check the book constantly if it's being borrowed or not and wait until the book is available.
+
+US 04.02.01 
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username so that I can easily manage and see all of my requested books.
+
 US 04.03.01 
 As an owner, I want to be notified of a request so that I can respond in a timely manner.
 
