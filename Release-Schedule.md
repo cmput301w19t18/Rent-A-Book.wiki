@@ -9,11 +9,14 @@ Story point value of 6/10.
 *  (US 01.01.01) which will add books to the user's book list. Each book will have a clear, suitable description (at least title, author, and ISBN). 
 Story point value of 7/10 .
 
+* (US 01.03.01) implementing the book status which would be Available, Accepted, Requested and Borrowed. 
+Story point value 7/10.
+
 * (US 01.06.01) Allowing the user to view and edit a book description in my books. 
 Story point value 5/10.
 
-* (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. 
-Story point value 3/10.
+* ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. 
+Story point value 5/10.
 
 * (US 06.03.01) Borrowers should be able to view a list of books they are borrowing, each book with its description and owner username. 
 Story point value 3/10.
@@ -32,11 +35,8 @@ Story point value 5/10.
 * (US 01.02.01) Getting the book description by scanning it off the book. 
 Story point value 5/10.
 
-* (US 01.03.01) implementing the book status which would be Available, Accepted, Requested and Borrowed. 
-Story point value 7/10.
-
-* ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. 
-Story point value 5/10.
+* (US 01.05.01) Allowing the user to view a list of all my books, filtered by status. 
+Story point value 3/10.
 
 * (US 01.07.01) Allowing the user to delete a book in my books. Story point value 3/10.
 
