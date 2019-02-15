@@ -20,7 +20,7 @@ In this sprint, we want to implement the supplemental features of the previous u
 
 By the end of this sprint, the users should be able to scan books, view and declare book statuses, both manually and by scanning.
 
-## SPRINT 3
+### SPRINT 3
 In this sprint, we will be focusing on implementing the Accepting, Requesting and Borrowing functions.
 
 
