@@ -82,5 +82,5 @@ As an owner or borrower, I want to view any attached photograph for a book to se
 US 09.01.01
 As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book to reduce confusion and inconvenience when deciding on a meeting place for owners and borrowers to receive and return books.
 
-US 09.01.01
+US 09.02.01
 As a borrower, I want to view the geolocation of where to receive a book I will be borrowing to meet with the owner at the specified location with ease and in an organized fashion.
