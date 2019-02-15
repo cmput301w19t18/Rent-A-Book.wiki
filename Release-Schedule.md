@@ -1,4 +1,4 @@
-### PROJECT PART 4
+# PROJECT PART 4
 
 ### SPRINT 1
 In this sprint, we focus on creating and populating our database using firebase. This sprint refers to: 
