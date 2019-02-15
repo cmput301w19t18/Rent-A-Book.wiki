@@ -95,6 +95,7 @@ Story point value 3/10.
 
 * (US 07.02.01) Owners should be able to receive a returned book by scanning the book ISBN code to confirm they have it available.
 Story point value 3/10.
+* 
 
 By the end of this sprint, we want to have the borrowing and returning features.
 
