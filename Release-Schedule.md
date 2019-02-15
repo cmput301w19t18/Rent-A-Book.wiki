@@ -16,6 +16,9 @@ In this sprint, we want to implement the supplemental features of the previous u
 * ( US 01.04.01) Allowing the user to view a list of all my books, and their descriptions, statuses, and current borrowers. Story point value 5/10.
 * (US 01.07.01) Allowing the user to delete a book in my books. Story point value 3/10.
 
+## SPRINT 3
+In this sprint, we will be focusing on implementing the Accepting, Receiving and Borrowing functions.
+
 
 
 
