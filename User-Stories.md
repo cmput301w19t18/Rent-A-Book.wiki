@@ -27,3 +27,21 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
  
 US 07.02.01 
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available for other users to request if they want to borrow it.
+
+
+
+
+US 08.01.01
+As an owner, I want to attach a photo to a book of mine to showcase the book’s quality and other features that might make the book seem more appealing to borrowers. 
+
+US 08.02.01
+As an owner, I want to delete any attached photograph for a book of mine that is not desired and have greater control over the way books are displayed in my list.
+
+US 08.03.01
+As an owner or borrower, I want to view any attached photograph for a book to see the quality or other features of the book showcased and to be able to review the photo attached to books in my library.
+
+US 09.01.01
+As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book to reduce confusion and inconvenience when deciding on a meeting place for owners and borrowers to receive and return books.
+
+US 09.01.01
+As a borrower, I want to view the geolocation of where to receive a book I will be borrowing to meet with the owner at the specified location with ease and in an organized fashion.
