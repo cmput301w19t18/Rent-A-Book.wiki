@@ -8,5 +8,6 @@ Wow Factor Use Case
 * Post Condition: User receives a book recommendation based on their taste. 
 
 Basic flow: 
-1.User logs into their account
-2.Upon scrolling the user will find a list of recommended books based on their preferences. 
+
+1. User logs into their account
+2. Upon scrolling the user will find a list of recommended books based on their preferences. 
