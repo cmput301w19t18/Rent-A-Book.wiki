@@ -17,13 +17,13 @@ US 01.07.01
 As an owner, I want to delete a book in my books so that books I don’t want no longer show up there.
 
 US 02.01.01
-As an owner or borrower, I want a profile with a unique username and my contact information so that people and my friends can find me easily.
+As an owner or borrower, I want a profile with a unique username and my contact information so that people and my friends can distinguish me from other users and find me easily.
 
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile so that in case my contact information changes, I can be contacted with the updated information.
 
 US 02.03.01 
-As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can quickly see important information before requesting or borrowing books.
+As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can quickly see important information regarding the user before requesting or borrowing books.
 
 US 03.01.01 
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that I can find specific books faster.
@@ -33,6 +33,8 @@ As a borrower, I want search results to show each book not currently accepted or
 
 US 04.01.01 
 As a borrower, I want to request a book that is not currently accepted or borrowed so that I can not check the book constantly if it's being borrowed or not and wait until the book is available.
+
+[As a borrower, I want to request a book that is not currently accepted or borrowed so that I will not have to check to see whether the book is available or not.]
 
 US 04.02.01 
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username so that I can easily manage and see all of my requested books.
@@ -65,7 +67,7 @@ US 07.01.01
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so that I can confirm the book is returned and allow other users to request the book once again.
  
 US 07.02.01 
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available for other users to request if they want to borrow it.
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available and change its status accordingly so that other users can request if they want to borrow it.
 
 
 
@@ -77,7 +79,7 @@ US 08.02.01
 As an owner, I want to delete any attached photograph for a book of mine that is not desired and have greater control over the way books are displayed in my list.
 
 US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book to see the quality or other features of the book showcased and to be able to review the photo attached to books in my library.
+As an owner or borrower, I want to view any attached photograph for a book to see the quality or other features of the book showcased, and to be able to review the photo attached to books in my library and record their condition before lending it out.
 
 US 09.01.01
 As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book to reduce confusion and inconvenience when deciding on a meeting place for owners and borrowers to receive and return books.
