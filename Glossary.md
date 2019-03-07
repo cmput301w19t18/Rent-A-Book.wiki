@@ -21,4 +21,6 @@
 * **Photograph**: A digital image of the book. Used for users' reference
 * **Location**: a geographical location specified by the owner for where they will meet with a borrower to hand over the requested book.
 
-- Dictionary.com
+- Information sources:
+Dictionary.com
+Team members
