@@ -1,10 +1,10 @@
 Wow Factor Use Case
 
-* Name: book recommends 
+* Name: Book Recommendations 
 * Participating actors: Borrower
 * Goal: To recommend books based on borrower’s previous rentals and preferred books.
-* Trigger: When User logs into the app a recommended popup will display recommended books.
-* Pre Condition: User must have an account.
+* Trigger: Recommendations are updated when the user borrows a book of certain types
+* Pre Condition: User must have an account, and have selected their preferred genres.
 * Post Condition: User receives a book recommendation based on their taste. 
 
 Basic flow: 
