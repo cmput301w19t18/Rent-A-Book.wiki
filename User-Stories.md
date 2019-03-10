@@ -1,3 +1,5 @@
+US 01.01.01
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN) so that books and their information may be easily searched for in the database.
 US 01.02.01
 As an owner, I want the book description by scanning it off the book (at least the ISBN) because it makes entering new books much simpler and faster.
 
@@ -53,6 +55,10 @@ As an owner, I want to decline a request on one of my books so that I can preven
 
 US 05.03.01
  As a borrower, I want to be notified of an accepted request so that I know I can borrow the book
+US 05.04.01
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so I can keep track the books I have and look for others.
+
+Borrowing
 
 US 06.01.01 
 As an owner, I want to hand over a book by scanning the book ISBN and denoting the book as borrowed to confirm that I have handed the book off and am not in possession of it.
@@ -68,8 +74,6 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
  
 US 07.02.01 
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available and change its status accordingly so that other users can request if they want to borrow it.
-
-
 
 
 US 08.01.01
