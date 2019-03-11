@@ -6,4 +6,5 @@
 
 # Part 3:
 - Addressed feedback from part 2
-- Changed classes as specified
+- Changed classes as specified, removed classes as specified
+- Modified UML diagram to reflect changes
