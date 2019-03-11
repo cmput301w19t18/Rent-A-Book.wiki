@@ -33,3 +33,7 @@ SPRINT 6
 In this sprint, we will be applying changes that were assigned after the original as well as the very last use case our wow feature which involves giving the user book recommendations
 
     US 10.02.01 (Wow Feature) As a user, I want to be able to browse a selection of books recommended to me based on my preferences and borrowing history because I would like to read more books that I will enjoy. Story point value 8/10.
+
+# Additional:
+- Set up of the arrays in the user and book classes
+- handle duplicate books
