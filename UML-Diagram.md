@@ -1,1 +1,1 @@
-![UML](https://raw.githubusercontent.com/cmput301w19t18/Rent-A-Book/master/doc/UML_Diagram.png)
+![UML](https://raw.githubusercontent.com/cmput301w19t18/Rent-A-Book/master/doc/RentABook.png)
