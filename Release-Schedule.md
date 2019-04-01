@@ -129,7 +129,16 @@ Story point value 8/10.
 # For the Future:
 
 - Improve login activity, limit to one click
-- Improve map pinning, return to home screen after click
+
+- (US 09.02.01) As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
+
+- (US 02.02.01) As an owner or borrower, I want to edit the contact information in my profile.
+
+- (US 01.06.01) As an owner, I want to view and edit a book description in my books.
+
+- (US 01.07.01) As an owner, I want to delete a book in my books.
+
+- (US 02.03.01) As an owner or borrower, I want to retrieve and show the profile of a presented username.
 
 
 
