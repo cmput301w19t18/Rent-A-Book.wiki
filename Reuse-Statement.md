@@ -47,3 +47,5 @@
 
 ##  SuccessfulSignupActivity:
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
+##  ScannerBarcodeActivity
+- https://www.youtube.com/watch?v=czmEC5akcos
