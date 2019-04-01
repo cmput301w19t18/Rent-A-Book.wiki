@@ -54,3 +54,8 @@
 Apache 2.0 License: http://www.apache.org/licenses/LICENSE-2.0
 
 ZXing License: https://github.com/zxing/zxing/blob/master/LICENSE
+
+## MapsActivity
+-Oncreate-https://developers.google.com/maps/documentation/android-sdk/start,https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+-OnMapsDone/setLongClick - https://developers.google.com/maps/documentation/android-sdk/map
+
