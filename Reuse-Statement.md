@@ -48,4 +48,9 @@
 ##  SuccessfulSignupActivity:
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
 ##  ScannerBarcodeActivity
-- https://www.youtube.com/watch?v=czmEC5akcos
+- OnCreate: https://www.youtube.com/watch?v=czmEC5akcos
+- Constructor: The Scanner functions within the app use the open source ZXing barcode scanner, specifically the classes IntentIntegrater and IntentResult. The code is licensed for private use under Version 2.0 of the Apache License and is indicated in the source repository.
+
+Apache 2.0 License: http://www.apache.org/licenses/LICENSE-2.0
+
+ZXing License: https://github.com/zxing/zxing/blob/master/LICENSE
