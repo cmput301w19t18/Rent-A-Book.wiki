@@ -126,5 +126,10 @@ In this sprint, we will be applying changes that were assigned after the origina
 * US 10.02.01 (Wow Feature) As a user, I want to be able to browse a selection of books recommended to me based on my preferences and borrowing history because I would like to read more books that I will enjoy.
 Story point value 8/10.
 
+# For the Future:
+
+- Improve login activity, limit to one click
+- Improve map pinning, return to home screen after click
+
 
 
