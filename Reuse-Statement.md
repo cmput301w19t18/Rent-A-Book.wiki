@@ -23,6 +23,9 @@
 ##  HorizontalRecyclerView:
 - Constructor: https://stackoverflow.com/questions/35548110/setimageresource-
 
+##  HorizontalRecyclerViewAdapter:
+- onBindViewHolder: https://www.youtube.com/watch?v=y2xtLqP8dSQ
+
 ##  LoginActivity: 
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
 
@@ -32,6 +35,7 @@
 ##  PickGenrePreference, PickGenrePreferenceBooks:
 - Constructor: https://medium.com/@droidbyme/android-material-design-tabs-tab-layout-with-swipe-884085ae80ff
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
+- onCreate: https://www.techotopia.com/index.php/An_Android_Jetpack_LiveData_Tutorials
 
 ##  ProfileActivity:
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
@@ -47,15 +51,10 @@
 
 ##  SuccessfulSignupActivity:
 - onCreate: https://tips.androidhive.info/2013/10/android-make-activity-as-fullscreen-removing-title-bar-or-action-bar/#disqus_thread
+
 ##  ScannerBarcodeActivity
 - OnCreate: https://www.youtube.com/watch?v=czmEC5akcos
-- Constructor: The Scanner functions within the app use the open source ZXing barcode scanner, specifically the classes IntentIntegrater and IntentResult. The code is licensed for private use under Version 2.0 of the Apache License and is indicated in the source repository.
-
-Apache 2.0 License: http://www.apache.org/licenses/LICENSE-2.0
-
-ZXing License: https://github.com/zxing/zxing/blob/master/LICENSE
 
 ## MapsActivity
 -Oncreate-https://developers.google.com/maps/documentation/android-sdk/start,https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
 -OnMapsDone/setLongClick - https://developers.google.com/maps/documentation/android-sdk/map
-
